@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — Dashboard</title>
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- HEADER -->
+    <header class="header">
+      <h1 class="header__title">Dashboard</h1>
+      <div class="header__icons">
+        <img src="images/icons/search.svg" alt="Search">
+        <img src="images/icons/bell.svg" alt="Notifications">
+        <img src="images/icons/user.svg" alt="User">
+      </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="nav">
+      <ul class="nav__list">
+        <li class="nav__item"><a href="home.html" class="active">Home</a></li>
+        <li class="nav__item"><a href="portfolio.html">Portfolio</a></li>
+        <li class="nav__item"><a href="#">Reports</a></li>
+        <li class="nav__item"><a href="#">Analytics</a></li>
+        <li class="nav__item"><a href="#">Settings</a></li>
+      </ul>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+      <h2 class="main__header">Overview</h2>
+
+      <!-- Row 1: 3 cards spanning 2 columns each -->
+      <div class="main__card main__card--span2">
+        <h3>Total Revenue</h3>
+        <p>$124,500</p>
+      </div>
+      <div class="main__card main__card--span2">
+        <h3>Active Users</h3>
+        <p>8,420</p>
+      </div>
+      <div class="main__card main__card--span2">
+        <h3>Conversion Rate</h3>
+        <p>4.6%</p>
+      </div>
+
+      <!-- Row 2: Top Performers (nested 2x2 grid) + wide card -->
+      <div class="main__card main__card--span3">
+        <h3>Top Performers</h3>
+        <div class="top-performers">
+          <div class="top-performers__chart">
+            <h4>Q1 Sales</h4>
+            <img src="images/charts/chart1.png" alt="Q1 Sales Chart">
+          </div>
+          <div class="top-performers__chart">
+            <h4>Q2 Sales</h4>
+            <img src="images/charts/chart2.png" alt="Q2 Sales Chart">
+          </div>
+          <div class="top-performers__chart">
+            <h4>Q3 Sales</h4>
+            <img src="images/charts/chart3.png" alt="Q3 Sales Chart">
+          </div>
+          <div class="top-performers__chart">
+            <h4>Q4 Sales</h4>
+            <img src="images/charts/chart4.png" alt="Q4 Sales Chart">
+          </div>
+        </div>
+      </div>
+      <div class="main__card main__card--span3">
+        <h3>Recent Activity</h3>
+        <p>Activity feed content here.</p>
+      </div>
+
+      <!-- Row 3: Full-width card -->
+      <div class="main__card main__card--span6">
+        <h3>Performance Trends</h3>
+        <img src="images/charts/chart5.png" alt="Performance Trend Chart">
+      </div>
+
+      <!-- Row 4: 2 more cards -->
+      <div class="main__card main__card--span3">
+        <h3>Engagement</h3>
+        <img src="images/charts/chart6.png" alt="Engagement Chart">
+      </div>
+      <div class="main__card main__card--span3">
+        <h3>Growth</h3>
+        <img src="images/charts/chart7.png" alt="Growth Chart">
+      </div>
+
+      <!-- FOOTER -->
+      <footer class="footer">
+        <p>&copy; 2025 Dashboard Inc. | <a href="#">Privacy</a> | <a href="#">Terms</a></p>
+      </footer>
+
+    </main>
+
+  </div>
+</body>
+</html>

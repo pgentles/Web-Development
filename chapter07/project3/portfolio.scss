@@ -1,0 +1,55 @@
+// ============================================
+// portfolio.scss — Portfolio page styles
+// ============================================
+
+@import 'base';
+@import 'components';
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto 1fr;
+  gap: $gap;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: $gap;
+  min-height: 100vh;
+
+  // Header spans both columns
+  .header {
+    grid-column: 1 / -1;
+  }
+
+  // Navigation in first column, second row
+  .nav {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  // Main content in second column, second row
+  .main {
+    grid-column: 2;
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(150px, 250px));
+    grid-template-rows: repeat(4, auto);
+    gap: $gap;
+
+    &__header {
+      grid-column: 1 / -1;
+      font-size: $font-size-lg;
+      font-weight: 700;
+      color: $primary-color;
+      padding-bottom: 0.5em;
+      border-bottom: 2px solid $secondary-color;
+    }
+
+    .portfolio-grid {
+      grid-column: 1 / -1;
+    }
+
+    .footer {
+      grid-column: 1 / -1;
+    }
+  }
+}

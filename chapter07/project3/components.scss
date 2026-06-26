@@ -1,0 +1,204 @@
+// ============================================
+// components.scss — Header, nav, footer, widgets
+// ============================================
+
+@import 'base';
+
+// ---- HEADER ----
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: $padding $padding * 1.5;
+  background-color: $primary-color;
+  color: $white;
+
+  &__title {
+    font-size: $font-size-xl;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+
+  &__icons {
+    display: flex;
+    gap: 0.75em;
+    align-items: center;
+
+    img,
+    svg {
+      width: 24px;
+      height: 24px;
+      fill: $white;
+      cursor: pointer;
+      transition: opacity 0.2s ease;
+
+      &:hover {
+        opacity: 0.7;
+      }
+    }
+  }
+}
+
+// ---- NAVIGATION ----
+.nav {
+  background-color: $nav-bg;
+  padding: $padding;
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25em;
+  }
+
+  &__item {
+    a {
+      display: block;
+      padding: 0.6em 1em;
+      color: $nav-text;
+      font-size: $font-size-sm;
+      border-radius: 4px;
+      transition: background-color 0.2s ease;
+
+      &:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+        text-decoration: none;
+      }
+
+      &.active {
+        background-color: $secondary-color;
+        color: $white;
+        font-weight: 600;
+      }
+    }
+  }
+}
+
+// ---- MAIN CONTENT ----
+.main {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(150px, 250px));
+  grid-template-rows: repeat(4, auto);
+  gap: $gap;
+  padding: $padding;
+
+  &__header {
+    grid-column: 1 / -1;
+    font-size: $font-size-lg;
+    font-weight: 700;
+    color: $primary-color;
+    padding-bottom: 0.5em;
+    border-bottom: 2px solid $secondary-color;
+  }
+
+  &__card {
+    background-color: $white;
+    border-radius: 6px;
+    padding: $padding;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+
+    &--span2 {
+      grid-column: span 2;
+    }
+
+    &--span3 {
+      grid-column: span 3;
+    }
+
+    &--span4 {
+      grid-column: span 4;
+    }
+
+    &--span6 {
+      grid-column: 1 / -1;
+    }
+
+    h3 {
+      font-size: $font-size-base;
+      color: $primary-color;
+      margin-bottom: 0.5em;
+    }
+
+  }
+
+// ---- TOP PERFORMERS GRID ----
+.top-performers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: $gap;
+
+  &__chart {
+    background-color: $chart-bg;
+    border-radius: 6px;
+    padding: $padding;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    h4 {
+      font-size: $font-size-sm;
+      color: $text-light;
+      margin-bottom: 0.5em;
+    }
+  }
+}
+
+// ---- FOOTER ----
+.footer {
+  grid-column: 1 / -1;
+  background-color: $footer-bg;
+  color: $footer-text;
+  padding: $padding $padding * 1.5;
+  text-align: center;
+  font-size: $font-size-sm;
+  border-radius: 0 0 6px 6px;
+
+  a {
+    color: $secondary-color;
+  }
+}
+
+// ---- PORTFOLIO GRID ----
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: $gap;
+
+  &__item {
+    background-color: $white;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    h4 {
+      padding: 0.75em 1em 0.25em;
+      font-size: $font-size-base;
+      color: $primary-color;
+    }
+
+    p {
+      padding: 0 1em 1em;
+      font-size: $font-size-sm;
+      color: $text-light;
+    }
+  }
+}
